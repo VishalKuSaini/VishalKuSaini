@@ -90,8 +90,19 @@
 ## 📊 Coding Stats
 
 <p align="center">
+  <a href="https://leetcode.com/u/velvet_iris/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://www.geeksforgeeks.org/profile/vishalksaini"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
+  <a href="https://www.codechef.com/users/sainiivishall"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/velvet_iris/"><img src="https://leetcard.jacoblin.cool/velvet_iris?theme=dark&font=Fira%20Code" height="170" alt="LeetCode stats"></a>
+  <a href="https://www.geeksforgeeks.org/profile/vishalksaini"><img src="https://gfgstatscard.vercel.app/vishalksaini" height="170" alt="GeeksforGeeks stats"></a>
+  <a href="https://www.codechef.com/users/sainiivishall"><img src="https://codechef-readme-stats.onrender.com/sainiivishall" height="170" alt="CodeChef stats"></a>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=VishalKuSaini&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak">
-  <img src="https://leetcard.jacoblin.cool/vishalkusaini?theme=dark&font=Fira%20Code" height="170" alt="LeetCode stats">
 </p>
 
 <p align="center"><b>Thanks for visiting! Let's connect and build something.</b></p>
